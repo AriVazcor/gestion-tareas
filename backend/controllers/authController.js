@@ -51,7 +51,7 @@ exports.login = async (req, res) => {
             return res.status(400).json({ message: 'Credenciales inválidas' });
         }
 
-        // 3. Generamos un token JWT (la "llave" para que el usuario esté logueado)
+        // 3. Generamos un token JWT
         const token = jwt.sign({ userId: user._id }, process.env.JWT_SECRET, { expiresIn: '1h' });
 
         // 4. Devolvemos el token

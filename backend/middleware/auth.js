@@ -20,7 +20,7 @@ module.exports = (req, res, next) => {
         // De esta forma, los controladores sabrán exactamente qué usuario está haciendo la petición
         req.user = decoded; 
         
-        // 5. ¡Le dejamos pasar al controlador!
+        // 5. Le dejamos pasar al controlador
         next(); 
     } catch (error) {
         res.status(401).json({ message: 'El token no es válido o ha expirado' });

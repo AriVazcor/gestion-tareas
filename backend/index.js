@@ -6,7 +6,7 @@ require('dotenv').config(); // Carga las variables del archivo .env
 // Inicializamos la aplicación de Express
 const app = express();
 
-// Configuramos los "middlewares" (intermediarios)
+// Configuramos los middlewares
 app.use(cors()); // Permite que el frontend se comunique con este backend sin bloqueos de seguridad
 app.use(express.json()); // Permite al servidor entender los datos que le lleguen en formato JSON
 
