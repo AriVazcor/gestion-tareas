@@ -64,7 +64,7 @@ exports.login = async (req, res) => {
 // Controlador para "Me" (Obtener datos del usuario actual)
 exports.getMe = async (req, res) => {
     try {
-        // req.user lo añadiremos más tarde con un middleware protector
+        // req.user lo añadiremos en el middleware protector
         const user = await User.findById(req.user.userId).select('-password'); // Excluimos la contraseña por seguridad
         if (!user) {
              return res.status(404).json({ message: 'Usuario no encontrado' });

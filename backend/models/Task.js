@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 const taskSchema = new mongoose.Schema({
     listId: { type: mongoose.Schema.Types.ObjectId, ref: 'List', required: true }, 
     userId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true }, 
-    text: { type: String, required: true, minlength: 3, maxlength: 120 }, 
+    text: { type: String, required: true, minlength: 3, maxlength: 150 }, 
     completed: { type: Boolean, default: false }, 
     priority: { type: String, enum: ['low', 'medium', 'high'], default: 'medium' }, 
     reminderAt: { type: Date, default: null }, 
